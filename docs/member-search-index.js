@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"<Unnamed>","c":"BMI","l":"BMI()","u":"%3Cinit%3E()","k":"3"},{"p":"<Unnamed>","c":"BMI","l":"getKategori(double)","k":"6"},{"p":"<Unnamed>","c":"BMI","l":"hitungBMI(double, double)","u":"hitungBMI(double,double)","k":"6"},{"p":"<Unnamed>","c":"BMI","l":"main(String[])","u":"main(java.lang.String[])","k":"6"}];updateSearchResults();
